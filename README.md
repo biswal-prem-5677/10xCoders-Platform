@@ -1,4 +1,41 @@
-# 10xCoders Online Education Platform
+<div align="center">
+
+# 🚀 10xCoders: Online Education Platform
+
+**An AI-powered, full-stack learning platform for coders: learn, practice, prepare and grow in one place.**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+</div>
+
+---
+
+## ✨ Features
+
+- 🤖 **AI Tutor:** get help with concepts on demand
+- 💻 **Coding Practice:** solve problems with in-browser code execution (via Judge0)
+- 🔁 **Code Translator:** convert code between languages
+- 🎯 **Career Agent and Interview Prep:** guidance and practice for job readiness
+- 📚 **Courses and Dashboard:** structured learning with progress tracking
+- 🗂️ **Kanban board:** plan and track your own study tasks
+- 👥 **Community:** learn alongside other users
+
+## 🧰 Tech stack
+
+| Layer | Technology |
+| :-- | :-- |
+| Frontend | React, Vite |
+| Backend | Node.js, Express |
+| Database | MongoDB |
+| Code execution | Judge0 |
+| AI / ML notebooks | CNN and image-embedding experiments in `ai/` |
+
+---
 
 A full-stack online education platform for learning and coding.
 
