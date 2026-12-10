@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/biswal-prem-5677/10xCoders-Platform/main/assets/banner.svg" alt="10xCoders Platform" width="100%"/></p>
+
 <div align="center">
 
 # 🚀 10xCoders: Online Education Platform
